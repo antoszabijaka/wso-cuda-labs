@@ -1,0 +1,3 @@
+*.o
+*.exe
+/lab2/mandelbrot
